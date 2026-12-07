@@ -1,3 +1,4 @@
+/* basic reset */
 * {
     margin: 0;
     padding: 0;
@@ -15,6 +16,7 @@ body {
     overflow-x: hidden;
 }
 
+/* navbar styling */
 .navbar {
     position: sticky;
     top: 0;
@@ -23,37 +25,34 @@ body {
     justify-content: space-between;
     align-items: center;
     padding: 18px 60px;
-    background: rgba(11, 12, 16, 0.85);
-    backdrop-filter: blur(14px);
-    -webkit-backdrop-filter: blur(14px);
-    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    background-color: rgba(11, 12, 16, 0.92);
+    border-bottom: 1px solid #222530;
 }
 
 .logo {
     font-size: 26px;
-    font-weight: 800;
+    font-weight: bold;
     color: #c8e664;
     letter-spacing: 3px;
-    text-shadow: 0 0 18px rgba(200, 230, 100, 0.35);
 }
 
 .nav-links a {
     color: #e2e8f0;
     text-decoration: none;
     margin-left: 28px;
-    font-size: 14px;
+    font-size: 15px;
     font-weight: 600;
-    letter-spacing: 1px;
-    transition: color 0.3s ease;
+    transition: 0.3s;
 }
 
 .nav-links a:hover {
     color: #c8e664;
 }
 
+/* home / hero section */
 .hero-section {
     position: relative;
-    min-height: calc(100vh - 68px);
+    min-height: 92vh;
     display: flex;
     align-items: center;
     padding: 60px 80px;
@@ -73,8 +72,11 @@ body {
 
 .hero-overlay {
     position: absolute;
-    inset: 0;
-    background: linear-gradient(90deg, rgba(11, 12, 16, 0.94) 0%, rgba(11, 12, 16, 0.65) 48%, rgba(11, 12, 16, 0.15) 100%);
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to right, rgba(11, 12, 16, 0.95), rgba(11, 12, 16, 0.6), rgba(11, 12, 16, 0.2));
     z-index: 1;
 }
 
@@ -87,23 +89,22 @@ body {
 .hero-tag {
     display: inline-block;
     padding: 6px 14px;
-    background: rgba(200, 230, 100, 0.12);
-    border: 1px solid rgba(200, 230, 100, 0.45);
+    background-color: rgba(200, 230, 100, 0.15);
+    border: 1px solid #c8e664;
     color: #c8e664;
     font-size: 12px;
-    font-weight: 700;
+    font-weight: bold;
     letter-spacing: 2px;
-    border-radius: 30px;
+    border-radius: 25px;
     margin-bottom: 18px;
 }
 
 .hero-section h1 {
-    font-size: clamp(40px, 5vw, 66px);
+    font-size: 56px;
     color: #c8e664;
-    line-height: 1.1;
+    line-height: 1.15;
     font-weight: 800;
-    margin-bottom: 22px;
-    text-shadow: 0 4px 20px rgba(0, 0, 0, 0.6);
+    margin-bottom: 20px;
 }
 
 .side-text {
@@ -111,7 +112,7 @@ body {
     font-size: 18px;
     line-height: 1.6;
     color: #cbd5e1;
-    margin-bottom: 34px;
+    margin-bottom: 32px;
 }
 
 .hero-btns {
@@ -122,34 +123,32 @@ body {
 
 .btn {
     display: inline-block;
-    padding: 15px 30px;
-    background: linear-gradient(135deg, #c8e664, #a8d138);
+    padding: 14px 28px;
+    background-color: #c8e664;
     color: #0b0c10;
     text-decoration: none;
-    font-weight: 800;
+    font-weight: bold;
     font-size: 15px;
     border-radius: 8px;
-    box-shadow: 0 8px 24px rgba(200, 230, 100, 0.25);
-    transition: transform 0.25s ease, box-shadow 0.25s ease;
+    transition: 0.3s;
 }
 
 .btn:hover {
+    background-color: #b4d44c;
     transform: translateY(-3px);
-    box-shadow: 0 12px 30px rgba(200, 230, 100, 0.4);
 }
 
 .btn-outline {
     display: inline-block;
-    padding: 15px 28px;
-    background: rgba(255, 255, 255, 0.06);
-    backdrop-filter: blur(8px);
-    border: 1px solid rgba(255, 255, 255, 0.25);
+    padding: 14px 28px;
+    background-color: rgba(255, 255, 255, 0.08);
+    border: 1px solid #555a6e;
     color: #ffffff;
     text-decoration: none;
-    font-weight: 700;
+    font-weight: bold;
     font-size: 15px;
     border-radius: 8px;
-    transition: border-color 0.25s ease, color 0.25s ease;
+    transition: 0.3s;
 }
 
 .btn-outline:hover {
@@ -157,6 +156,7 @@ body {
     color: #c8e664;
 }
 
+/* about section */
 .about-section {
     position: relative;
     min-height: 100vh;
@@ -166,12 +166,13 @@ body {
     align-items: center;
     justify-content: center;
     padding: 90px 20px;
-    border-top: 1px solid rgba(255, 255, 255, 0.08);
+    border-top: 1px solid #222530;
 }
 
 .about-bg-video, .anime-bg-video, .contact-bg-video {
     position: absolute;
-    inset: 0;
+    top: 0;
+    left: 0;
     width: 100%;
     height: 100%;
     object-fit: cover;
@@ -180,15 +181,18 @@ body {
 
 .about-overlay, .anime-overlay, .contact-overlay {
     position: absolute;
-    inset: 0;
-    background: rgba(11, 12, 16, 0.82);
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(11, 12, 16, 0.85);
     z-index: 1;
 }
 
 .about-container {
     position: relative;
     z-index: 2;
-    max-width: 920px;
+    max-width: 900px;
     width: 100%;
     margin: 0 auto;
 }
@@ -200,12 +204,12 @@ body {
 
 .about-header h2, .anime-header h2 {
     color: #c8e664;
-    font-size: 2.4rem;
+    font-size: 38px;
     margin-bottom: 12px;
 }
 
 .about-header p, .anime-header p {
-    font-size: 1.08rem;
+    font-size: 17px;
     line-height: 1.6;
     color: #e2e8f0;
     max-width: 680px;
@@ -215,18 +219,15 @@ body {
 .info-grid {
     display: flex;
     flex-direction: column;
-    gap: 22px;
+    gap: 20px;
 }
 
 .info-card {
-    background: rgba(255, 255, 255, 0.05);
-    backdrop-filter: blur(14px);
-    -webkit-backdrop-filter: blur(14px);
-    border: 1px solid rgba(255, 255, 255, 0.12);
-    border-radius: 16px;
-    padding: 28px 32px;
-    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
-    transition: transform 0.3s ease, border-color 0.3s ease;
+    background-color: rgba(24, 27, 36, 0.88);
+    border: 1px solid #2d3242;
+    border-radius: 14px;
+    padding: 26px 30px;
+    transition: 0.3s;
 }
 
 .info-card:hover {
@@ -236,12 +237,12 @@ body {
 
 .info-card h3 {
     color: #c8e664;
-    font-size: 1.35rem;
+    font-size: 22px;
     margin-bottom: 10px;
 }
 
 .info-card p {
-    font-size: 1.02rem;
+    font-size: 16px;
     line-height: 1.7;
     color: #e5e7eb;
 }
@@ -249,11 +250,13 @@ body {
 .about-section strong {
     color: #c8e664;
 }
+
+/* anime cards section */
 .anime-section {
     position: relative;
     overflow: hidden;
     padding: 90px 20px;
-    border-top: 1px solid rgba(255, 255, 255, 0.08);
+    border-top: 1px solid #222530;
 }
 
 .anime-container {
@@ -264,26 +267,25 @@ body {
 }
 
 .anime-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
     gap: 28px;
 }
 
 .anime-card {
-    background: rgba(255, 255, 255, 0.05);
-    backdrop-filter: blur(12px);
-    -webkit-backdrop-filter: blur(12px);
-    border: 1px solid rgba(255, 255, 255, 0.12);
-    border-radius: 16px;
+    width: 265px;
+    background-color: rgba(24, 27, 36, 0.9);
+    border: 1px solid #2d3242;
+    border-radius: 14px;
     overflow: hidden;
     display: flex;
     flex-direction: column;
-    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.4);
-    transition: transform 0.35s ease, border-color 0.35s ease;
+    transition: 0.3s;
 }
 
 .anime-card:hover {
-    transform: translateY(-10px);
+    transform: translateY(-8px);
     border-color: #c8e664;
 }
 
@@ -300,32 +302,28 @@ body {
     height: 100%;
     object-fit: cover;
     cursor: pointer;
-    transition: transform 0.4s ease;
+    transition: 0.4s;
 }
 
 .anime-card:hover .anime-img-box video {
     transform: scale(1.05);
 }
 
-.anime-img-box video:focus {
-    outline: none;
-}
-
 .lang-badge {
     position: absolute;
     top: 12px;
     right: 12px;
-    background: rgba(11, 12, 16, 0.85);
+    background-color: #0b0c10;
     color: #c8e664;
     border: 1px solid #c8e664;
-    padding: 5px 12px;
-    font-size: 0.78rem;
-    font-weight: 700;
+    padding: 4px 12px;
+    font-size: 12px;
+    font-weight: bold;
     border-radius: 20px;
 }
 
 .anime-info {
-    padding: 22px;
+    padding: 20px;
     text-align: center;
     display: flex;
     flex-direction: column;
@@ -335,35 +333,41 @@ body {
 
 .anime-info h3 {
     color: #ffffff;
-    font-size: 1.3rem;
+    font-size: 20px;
     margin-bottom: 6px;
 }
 
 .anime-info p {
     color: #9ca3af;
-    font-size: 0.9rem;
-    margin-bottom: 20px;
+    font-size: 14px;
+    margin-bottom: 18px;
 }
 
 .watch-btn {
     display: inline-block;
     width: 100%;
     padding: 12px 0;
-    background: linear-gradient(135deg, #c8e664, #a8d138);
+    background-color: #c8e664;
     color: #0b0c10;
-    font-weight: 800;
-    font-size: 0.9rem;
+    font-weight: bold;
+    font-size: 14px;
     text-decoration: none;
     border-radius: 8px;
+    transition: 0.3s;
 }
 
+.watch-btn:hover {
+    background-color: #b4d44c;
+}
+
+/* contact and creator details */
 .contact-section {
     position: relative;
     min-height: 100vh;
     width: 100%;
     overflow: hidden;
     padding-top: 90px;
-    border-top: 1px solid rgba(255, 255, 255, 0.08);
+    border-top: 1px solid #222530;
 }
 
 .contact-container {
@@ -376,7 +380,7 @@ body {
 
 .section-title {
     color: #ffffff;
-    font-size: 2.5rem;
+    font-size: 40px;
     font-weight: 800;
     margin-bottom: 10px;
 }
@@ -387,30 +391,29 @@ body {
 
 .contact-subtitle {
     color: #e2e8f0;
-    font-size: 1.05rem;
+    font-size: 17px;
     margin-bottom: 30px;
 }
 
 .creator-card {
-    background: rgba(18, 20, 28, 0.72);
-    backdrop-filter: blur(12px);
-    border: 1px solid rgba(200, 230, 100, 0.35);
+    background-color: rgba(20, 22, 30, 0.9);
+    border: 1px solid #3a4228;
     border-left: 4px solid #c8e664;
-    border-radius: 14px;
-    padding: 26px;
+    border-radius: 12px;
+    padding: 24px;
     margin-bottom: 28px;
 }
 
 .creator-card h3 {
     color: #c8e664;
-    font-size: 1.3rem;
+    font-size: 20px;
     margin-bottom: 6px;
 }
 
 .creator-name {
     color: #ffffff;
-    font-weight: 800;
-    font-size: 1.15rem;
+    font-weight: bold;
+    font-size: 18px;
     margin-bottom: 10px;
 }
 
@@ -441,12 +444,11 @@ body {
 .contact-form textarea {
     width: 100%;
     padding: 15px 18px;
-    background: rgba(18, 20, 28, 0.8);
-    backdrop-filter: blur(10px);
-    border: 1px solid rgba(255, 255, 255, 0.18);
+    background-color: rgba(20, 22, 30, 0.9);
+    border: 1px solid #2d3242;
     border-radius: 10px;
     color: #ffffff;
-    font-size: 1rem;
+    font-size: 16px;
     outline: none;
 }
 
@@ -457,31 +459,38 @@ body {
 
 .contact-form button {
     width: 100%;
-    padding: 16px;
-    background: linear-gradient(135deg, #c8e664, #a8d138);
+    padding: 15px;
+    background-color: #c8e664;
     color: #0b0c10;
-    font-weight: 800;
-    font-size: 1rem;
+    font-weight: bold;
+    font-size: 16px;
     border: none;
     border-radius: 10px;
     cursor: pointer;
+    transition: 0.3s;
 }
 
+.contact-form button:hover {
+    background-color: #b4d44c;
+}
+
+/* footer */
 .footer-bar {
     position: relative;
     z-index: 2;
-    background: rgba(6, 7, 10, 0.92);
+    background-color: #06070a;
     text-align: center;
     padding: 24px 20px;
-    border-top: 1px solid rgba(255, 255, 255, 0.08);
+    border-top: 1px solid #222530;
     color: #9ca3af;
-    font-size: 0.95rem;
+    font-size: 15px;
 }
 
 .footer-bar strong {
     color: #c8e664;
 }
 
+/* mobile view */
 @media (max-width: 768px) {
     .navbar {
         padding: 16px 24px;
@@ -496,5 +505,9 @@ body {
 
     .hero-section {
         padding: 50px 24px;
+    }
+
+    .hero-section h1 {
+        font-size: 38px;
     }
 }
