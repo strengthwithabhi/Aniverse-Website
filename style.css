@@ -1,4 +1,4 @@
-/* basic reset */
+
 * {
     margin: 0;
     padding: 0;
@@ -16,7 +16,7 @@ body {
     overflow-x: hidden;
 }
 
-/* navbar styling */
+/* navbar  */
 .navbar {
     position: sticky;
     top: 0;
@@ -49,7 +49,7 @@ body {
     color: #c8e664;
 }
 
-/* home / hero section */
+/* home AND hero section */
 .hero-section {
     position: relative;
     min-height: 92vh;
@@ -490,7 +490,7 @@ body {
     color: #c8e664;
 }
 
-/* mobile view */
+/* MOBILE ME BHI CHALEGA */
 @media (max-width: 768px) {
     .navbar {
         padding: 16px 24px;
